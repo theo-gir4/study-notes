@@ -1,0 +1,7 @@
+# local ignores - theo-gir4
+coverage/
+.direnv/
+.env.local
+*.log
+.obsidian/workspace.json
+.DS_Store
